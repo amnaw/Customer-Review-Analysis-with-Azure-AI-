@@ -1,0 +1,68 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# MSTest test results
+TestResults/
+
+# User-specific files
+*.rsuser
+*.userosscache
+*.userprefs
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# Azure AI generated files (contain processed data, not sensitive)
+sentiment_analysis_response_*.json
+ocr_analysis_response_*.json
+*_fallback_*.txt
+
+# Audio/Image/PDF test files (add your specific test files here)
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.pdf
+
+# User secrets (already handled by .NET user secrets, but good to be explicit)
+appsettings.Development.json
+appsettings.local.json
+
+# Environment variables
+.env
+.env.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
+*.tmp
+*.temp
+*.log
